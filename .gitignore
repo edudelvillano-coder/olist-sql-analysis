@@ -1,0 +1,13 @@
+# Raw data: downloaded from Kaggle, not redistributed (CC BY-NC-SA 4.0)
+data/raw/*.csv
+data/raw/*.zip
+
+# Database file is rebuilt by R/01_build_database.R
+*.duckdb
+*.duckdb.wal
+
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+output/model_summary.rds
