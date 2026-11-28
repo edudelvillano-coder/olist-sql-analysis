@@ -147,4 +147,4 @@ Analysis window: **January 2017 - August 2018**. 2016 contains only a few hundre
 
 ## Author
 
-**Eduardo Del Villano**, Statistical and Economic Sciences, University of Milano-Bicocca, https://www.linkedin.com/in/eduardo-del-villano-08450b356/, edudelvillano@gmail.com
+**Eduardo Del Villano**, Statistical and Economic Sciences, University of Milano-Bicocca · [LinkedIn](https://www.linkedin.com/in/eduardo-del-villano-08450b356/) · [Email](mailto:edudelvillano@gmail.com)
